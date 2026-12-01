@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Belajar Fungsi Matematika</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fc;color:#202b45}
+header{background:linear-gradient(120deg,#172554,#2563eb);color:white;padding:35px 20px;text-align:center}
+header h1{font-size:30px;margin:10px}
+header p{color:#dbeafe}
+nav{background:#172554;padding:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;position:sticky;top:0;z-index:10}
+nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
+nav a:hover{color:#93c5fd}
+.hero{text-align:center;padding:45px 20px;background:#dbeafe}
+.hero h2{color:#1e40af}
+.container{max-width:950px;margin:auto;padding:20px}
+.card{background:white;padding:23px;margin:20px 0;border-radius:15px;box-shadow:0 4px 15px #1e293b12}
+h2{color:#1d4ed8}
+h3{color:#334155}
+.formula{background:#eff6ff;padding:15px;border-left:5px solid #2563eb;border-radius:8px;margin:12px 0;font-size:18px;font-weight:bold;text-align:center}
+.example{background:#f0fdf4;padding:15px;border-radius:10px;line-height:1.8}
+button{border:0;border-radius:8px;background:#2563eb;color:white;padding:12px 18px;cursor:pointer;margin:5px;font-weight:bold}
+button:hover{background:#1d4ed8}
+.option{display:block;width:100%;text-align:left;background:#f1f5f9;color:#1e293b;margin:9px 0;border:1px solid #cbd5e1}
+.option:hover{background:#dbeafe}
+.option:disabled{cursor:default;opacity:1}
+.correct{background:#bbf7d0!important;border-color:#16a34a!important}
+.wrong{background:#fecaca!important;border-color:#dc2626!important}
+.result{font-weight:bold;margin-top:15px}
+.hidden{display:none}
+input{padding:12px;border:1px solid #94a3b8;border-radius:8px;width:100%;max-width:300px;font-size:16px}
+footer{text-align:center;background:#172554;color:white;padding:25px;margin-top:30px}
+.badge{background:#dbeafe;color:#1d4ed8;padding:7px 12px;border-radius:20px;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+  <span class="badge">MEDIA PEMBELAJARAN MATEMATIKA</span>
+  <h1>FUNGSI KOMPOSISI & FUNGSI INVERS</h1>
+  <p>Belajar Matematika Lebih Mudah, Seru, dan Menyenangkan!</p>
+</header>
+
+<nav>
+  <a href="#beranda">Beranda</a>
+  <a href="#materi">Materi</a>
+  <a href="#contoh">Contoh Soal</a>
+  <a href="#latihan">Latihan</a>
+  <a href="#game">Game</a>
+</nav>
+
+<section class="hero" id="beranda">
+  <h2>Selamat Datang di Ruang Matematika!</h2>
+  <p>Mari memahami fungsi komposisi dan fungsi invers melalui materi, latihan soal, dan permainan interaktif.</p>
+  <a href="#materi"><button>Mulai Belajar</button></a>
+</section>
+
+<main class="container">
+
+<section class="card" id="materi">
+<h2>📚 MATERI PEMBELAJARAN</h2>
+
+<h3>A. Fungsi Komposisi</h3>
+<p><b>Pengertian:</b> Fungsi komposisi adalah penggabungan dua fungsi atau lebih sehingga menghasilkan fungsi baru.</p>
+
+<div class="formula">(f ∘ g)(x) = f(g(x))</div>
+
+<p>Keterangan:</p>
+<ul>
+<li>f dan g adalah fungsi.</li>
+<li>g(x) dikerjakan terlebih dahulu.</li>
+<li>Hasil g(x) kemudian dimasukkan ke fungsi f.</li>
+<li>Urutan komposisi berpengaruh terhadap hasil.</li>
+</ul>
+
+<h3>Contoh Fungsi Komposisi</h3>
+<div class="example">
+Diketahui:<br>
+f(x) = 2x + 3<br>
+g(x) = x - 1<br><br>
+Tentukan (f ∘ g)(x)!<br><br>
+Penyelesaian:<br>
+f(g(x)) = 2(x - 1) + 3<br>
+= 2x - 2 + 3<br>
+= 2x + 1<br><br>
+<b>Jadi, (f ∘ g)(x) = 2x + 1.</b>
+</div>
+
+<h3>B. Fungsi Invers</h3>
+<p><b>Pengertian:</b> Fungsi invers adalah fungsi kebalikan yang mengembalikan hasil suatu fungsi ke nilai asalnya. Fungsi invers ditulis dengan simbol f⁻¹(x).</p>
+
+<div class="formula">f(f⁻¹(x)) = x</div>
+
+<p>Langkah menentukan fungsi invers:</p>
+<ol>
+<li>Misalkan f(x) = y.</li>
+<li>Tukar posisi x dan y.</li>
+<li>Selesaikan persamaan untuk mendapatkan y.</li>
+<li>Ganti y dengan f⁻¹(x).</li>
+</ol>
+
+<h3>Contoh Fungsi Invers</h3>
+<div class="example">
+Diketahui:<br>
+f(x) = 2x + 4<br><br>
+Penyelesaian:<br>
+y = 2x + 4<br>
+Tukar x dan y:<br>
+x = 2y + 4<br>
+x - 4 = 2y<br>
+y = (x - 4)/2<br><br>
+<b>Jadi, f⁻¹(x) = (x - 4)/2.</b>
+</div>
+
+<h3>C. Sifat-Sifat Fungsi</h3>
+<ul>
+<li>Komposisi fungsi pada umumnya tidak komutatif: f ∘ g ≠ g ∘ f.</li>
+<li>Komposisi fungsi bersifat asosiatif.</li>
+<li>Fungsi memiliki invers jika merupakan fungsi bijektif pada domain dan kodomainnya.</li>
+<li>Invers dari komposisi: (f ∘ g)⁻¹ = g⁻¹ ∘ f⁻¹.</li>
+</ul>
+</section>
+
+<section class="card" id="contoh">
+<h2>✏️ CONTOH SOAL DAN PEMBAHASAN</h2>
+
+<h3>Soal 1: Fungsi Komposisi</h3>
+<p>Diketahui f(x) = 3x + 2 dan g(x) = x + 4. Tentukan (f ∘ g)(x)!</p>
+<div class="example">
+f(g(x)) = 3(x + 4) + 2<br>
+= 3x + 12 + 2<br>
+= 3x + 14<br>
+<b>Jawaban: 3x + 14.</b>
+</div>
+
+<h3>Soal 2: Fungsi Invers</h3>
+<p>Diketahui f(x) = 5x - 10. Tentukan inversnya!</p>
+<div class="example">
+y = 5x - 10<br>
+x = 5y - 10<br>
+x + 10 = 5y<br>
+y = (x + 10)/5<br>
+<b>Jawaban: f⁻¹(x) = (x + 10)/5.</b>
+</div>
+</section>
+
+<section class="card" id="latihan">
+<h2>📝 LATIHAN SOAL</h2>
+<p>Jawablah 5 pertanyaan berikut dengan benar untuk menguji pemahamanmu!</p>
+<div id="quiz">
+<h3 id="question"></h3>
+<div id="options"></div>
+<p class="result" id="feedback"></p>
+<p id="progress"></p>
+<button id="next" class="hidden" onclick="nextQuestion()">Soal Berikutnya →</button>
+</div>
+<div id="quizEnd" class="hidden">
+<h2>Latihan Selesai!</h2>
+<h3 id="quizScore"></h3>
+<p id="quizMessage"></p>
+<button onclick="restartQuiz()">Ulangi Latihan</button>
+</div>
+</section>
+
+<section class="card" id="game">
+<h2>🎮 GAME: TEBAK HASIL FUNGSI</h2>
+<p>Uji kecepatan dan ketepatanmu! Jawab soal acak dan kumpulkan poin sebanyak-banyaknya.</p>
+<div class="formula">⭐ Skor: <span id="score">0</span></div>
+<h3 id="gameQuestion">Tekan mulai untuk bermain!</h3>
+<div id="gameOptions"></div>
+<p id="gameFeedback" class="result"></p>
+<button onclick="startGame()" id="startGame">Mulai Game</button>
+<button onclick="nextGame()" id="gameNext" class="hidden">Soal Selanjutnya</button>
+</section>
+
+<section class="card">
+<h2>🌟 KESIMPULAN</h2>
+<p>Fungsi komposisi merupakan penggabungan dua fungsi atau lebih, sedangkan fungsi invers merupakan fungsi kebalikan. Keduanya penting untuk memahami hubungan antar fungsi dalam matematika.</p>
+<p><b>Terus berlatih agar semakin memahami materi!</b></p>
+</section>
+
+</main>
+
+<footer>
+<h3>MEDIA PEMBELAJARAN MATEMATIKA</h3>
+<p>Materi Fungsi Komposisi dan Fungsi Invers</p>
+<p>Semangat Belajar dan Raih Prestasimu!</p>
+</footer>
+
+<script>
+const questions = [
+{
+q:"Diketahui f(x)=2x+3 dan g(x)=x+2. Nilai (f ∘ g)(x) adalah ...",
+o:["2x+5","2x+7","2x+3","x+7"],a:1,
+e:"f(g(x)) = 2(x+2)+3 = 2x+7."
+},
+{
+q:"Jika f(x)=3x-6, maka f⁻¹(x) adalah ...",
+o:["(x+6)/3","(x-6)/3","3x+6","x/3-6"],a:0,
+e:"x=3y-6, sehingga y=(x+6)/3."
+},
+{
+q:"Diketahui f(x)=x² dan g(x)=x+1. Nilai (f ∘ g)(2) adalah ...",
+o:["4","6","9","12"],a:2,
+e:"g(2)=3, kemudian f(3)=9."
+},
+{
+q:"Jika f(x)=4x+8, inversnya adalah ...",
+o:["4x-8","(x-8)/4","(x+8)/4","x+8"],a:1,
+e:"x=4y+8, sehingga y=(x-8)/4."
+},
+{
+q:"Sifat komposisi fungsi pada umumnya adalah ...",
+o:["Komutatif","Tidak komutatif","Selalu sama","Tidak memiliki aturan"],a:1,
+e:"Pada umumnya f∘g tidak sama dengan g∘f."
+}
+];
+
+let qi=0, qscore=0, answered=false;
+
+function showQuestion(){
+ answered=false;
+ const q=questions[qi];
+ document.getElementById("question").textContent="Soal "+(qi+1)+": "+q.q;
+ document.getElementById("options").innerHTML="";
+ document.getElementById("feedback").textContent="";
+ document.getElementById("progress").textContent="Soal "+(qi+1)+" dari "+questions.length;
+ document.getElementById("next").classList.add("hidden");
+
+ q.o.forEach((v,i)=>{
+  let b=document.createElement("button");
+  b.className="option";
+  b.textContent=String.fromCharCode(65+i)+". "+v;
+  b.onclick=()=>checkAnswer(i,b);
+  document.getElementById("options").appendChild(b);
+ });
+}
+
+function checkAnswer(i,btn){
+ if(answered)return;
+ answered=true;
+ let q=questions[qi];
+ let buttons=document.querySelectorAll("#options button");
+ buttons.forEach(b=>b.disabled=true);
+ if(i===q.a){
+  qscore++;
+  btn.classList.add("correct");
+  document.getElementById("feedback").textContent="Benar! "+q.e;
+  document.getElementById("feedback").style.color="green";
+ }else{
+  btn.classList.add("wrong");
+  buttons[q.a].classList.add("correct");
+  document.getElementById("feedback").textContent="Belum tepat. "+q.e;
+  document.getElementById("feedback").style.color="red";
+ }
+ document.getElementById("next").classList.remove("hidden");
+ document.getElementById("next").textContent=qi===4?"Lihat Nilai":"Soal Berikutnya →";
+}
+
+function nextQuestion(){
+ qi++;
+ if(qi<questions.length)showQuestion();
+ else{
+  document.getElementById("quiz").classList.add("hidden");
+  document.getElementById("quizEnd").classList.remove("hidden");
+  document.getElementById("quizScore").textContent="Nilai kamu: "+(qscore*20);
+  document.getElementById("quizMessage").textContent=
+   qscore>=4?"Hebat! Pemahamanmu sangat baik.":"Tetap semangat! Pelajari kembali materi dan coba lagi.";
+ }
+}
+
+function restartQuiz(){
+ qi=0;qscore=0;
+ document.getElementById("quiz").classList.remove("hidden");
+ document.getElementById("quizEnd").classList.add("hidden");
+ showQuestion();
+}
+
+showQuestion();
+
+// GAME
+let score=0, gameAnswer=0, gameActive=false;
+
+function startGame(){
+ score=0;
+ gameActive=true;
+ document.getElementById("score").textContent=score;
+ document.getElementById("startGame").classList.add("hidden");
+ newGameQuestion();
+}
+
+function newGameQuestion(){
+ document.getElementById("gameFeedback").textContent="";
+ document.getElementById("gameNext").classList.add("hidden");
+ let type=Math.floor(Math.random()*2);
+ let a=Math.floor(Math.random()*5)+1;
+ let b=Math.floor(Math.random()*10)+1;
+ let x=Math.floor(Math.random()*5)+1;
+ let options=[];
+
+ if(type===0){
+  gameAnswer=a*(x+b);
+  document.getElementById("gameQuestion").textContent=
+   "Diketahui f(x)="+a+"x dan g(x)=x+"+b+". Berapakah (f ∘ g)("+x+")?";
+ }else{
+  gameAnswer=a*x+b;
+  document.getElementById("gameQuestion").textContent=
+   "Jika f(x)="+a+"x+"+b+", berapakah f("+x+")?";
+ }
+
+ options=[gameAnswer,gameAnswer+2,gameAnswer-2,gameAnswer+5];
+ options=options.sort(()=>Math.random()-0.5);
+
+ let area=document.getElementById("gameOptions");
+ area.innerHTML="";
+ options.forEach(v=>{
+  let btn=document.createElement("button");
+  btn.className="option";
+  btn.textContent=v;
+  btn.onclick=()=>checkGame(v,btn);
+  area.appendChild(btn);
+ });
+}
+
+function checkGame(value,btn){
+ if(!gameActive)return;
+ gameActive=false;
+ document.querySelectorAll("#gameOptions button").forEach(b=>b.disabled=true);
+ if(value===gameAnswer){
+  score+=10;
+  btn.classList.add("correct");
+  document.getElementById("gameFeedback").textContent="Benar! +10 poin 🎉";
+  document.getElementById("gameFeedback").style.color="green";
+ }else{
+  btn.classList.add("wrong");
+  document.getElementById("gameFeedback").textContent="Belum tepat! Jawaban benar: "+gameAnswer;
+  document.getElementById("gameFeedback").style.color="red";
+  document.querySelectorAll("#gameOptions button").forEach(b=>{
+   if(Number(b.textContent)===gameAnswer)b.classList.add("correct");
+  });
+ }
+ document.getElementById("score").textContent=score;
+ document.getElementById("gameNext").classList.remove("hidden");
+}
+
+function nextGame(){
+ gameActive=true;
+ newGameQuestion();
+}
+
+</script>
+</body>
+</html>
